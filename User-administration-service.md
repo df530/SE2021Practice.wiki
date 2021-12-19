@@ -1,3 +1,12 @@
+This service allows to manage users, add new ones, getting information about them, etc
+
+# Usage
+You can check working of our service by launching local server. There are some REST API endpoints, which allows to use this service. You can launch local server by
+
+`python 3 -m uvicorn main:app --reload`
+
+ try out endpoins in your browser on http://127.0.0.1:8000/docs
+
 # Users database
 Now users are saved in usual python dictionary. In the future we will create a real database by Mongo.
 
