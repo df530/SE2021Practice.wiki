@@ -5,7 +5,12 @@ You can check working of our service by launching local server. There are some R
 
 `python 3 -m uvicorn main:app --reload`
 
- try out endpoins in your browser on http://127.0.0.1:8000/docs
+ and try out endpoins in your browser on http://127.0.0.1:8000/docs
+
+Endpoints are:
+- http://127.0.0.1:8000/users/registration. It takes a special structure, containing information about new user (mail, password, name, birthdate etc). Returns code 201 if user was successfully added, otherwise throwing exception with message error.
+
+- http://127.0.0.1:8000/users//users/auth. It takes a special structure, containing authorization info (email and password). Returns code 200 if user was authorized, otherwise throwing exception error.
 
 # Users database
 Now users are saved in usual python dictionary. In the future we will create a real database by Mongo.
